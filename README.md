@@ -1,4 +1,4 @@
-# Xweather (xweather)
+# Xweather
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,94 +66,195 @@
 
 Xweather, a Vaisala company, provides weather data APIs delivering science-backed, hyper-local weather intelligence for operational applications. The Xweather Weather API exposes current conditions, forecasts, severe weather alerts, lightning data, air quality, observations, wildfire information, tropical cyclone tracks, and maritime weather through a single REST API. Authentication uses a client_id and client_secret passed as query parameters or HTTP headers.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/apis.yml)
+**Areas:** Air Quality · Company · Data · Forecast · Lightning · Maritime · Observations · Severe Weather · Weather · Climate · Satellite · Mapping
 
-## Scope
+## Xweather on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Xweather is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xweather/](https://apis.io/providers/xweather/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (9)
 
-- Air Quality
-- Company
-- Data
-- Forecasts
-- Lightning
-- Maritime
-- Observations
-- Severe Weather
-- Weather
+- [Xweather Air Quality API](https://apis.io/apis/xweather/xweather-air-quality-api/) — Air quality index and pollutant data
+- [Xweather Alerts API](https://apis.io/apis/xweather/xweather-alerts-api/) — Severe weather alerts and warnings
+- [Xweather Conditions API](https://apis.io/apis/xweather/xweather-conditions-api/) — Current and historical weather conditions
+- [Xweather Fires API](https://apis.io/apis/xweather/xweather-fires-api/) — Wildfire data
+- [Xweather Forecasts API](https://apis.io/apis/xweather/xweather-forecasts-api/) — Weather forecasts
+- [Xweather Lightning API](https://apis.io/apis/xweather/xweather-lightning-api/) — Lightning strike data and nowcasts
+- [Xweather Maritime API](https://apis.io/apis/xweather/xweather-maritime-api/) — Marine and ocean weather data
+- [Xweather Observations API](https://apis.io/apis/xweather/xweather-observations-api/) — Weather station observations
+- [Xweather Tropical API](https://apis.io/apis/xweather/xweather-tropical-api/) — Tropical cyclone and hurricane data
 
-## Timestamps
+### Published properties
 
-- **Created:** 2024-11-08
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Xweather Weather API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Xweather Weather API provides real-time and historical weather data including current conditions, forecasts, severe weather alerts, lightning data, air quality, maritime weather, wildfire data, and tropical cyclone information. Backed by Vaisala, Xweather delivers science-backed hyper-local weather intelligence through a RESTful interface authenticated with client ID and client secret.
+- [Xweather Agentic Access](https://apis.io/agentic-access/xweather/xweather-agentic-access/)
 
-- **Human URL:** [https://www.xweather.com/docs/weather-api](https://www.xweather.com/docs/weather-api)
-- **Base URL:** `https://data.api.xweather.com`
+#### JSON Schema (17)
 
-#### Tags
+The data models the API reads and writes.
 
-- Air Quality
-- Alerts
-- Data
-- Forecasts
-- Lightning
-- Maritime
-- Observations
-- Severe Weather
-- Weather
+- [AirQualityObservation](https://apis.io/schemas/xweather/xweather-air-quality-observation/)
+- [AirQualityResponse](https://apis.io/schemas/xweather/xweather-air-quality-response/)
+- [Alert](https://apis.io/schemas/xweather/xweather-alert/)
+- [AlertsResponse](https://apis.io/schemas/xweather/xweather-alerts-response/)
+- [ConditionsObservation](https://apis.io/schemas/xweather/xweather-conditions-observation/)
+- [ConditionsRecord](https://apis.io/schemas/xweather/xweather-conditions-record/)
+- [ConditionsResponse](https://apis.io/schemas/xweather/xweather-conditions-response/)
+- [FiresResponse](https://apis.io/schemas/xweather/xweather-fires-response/)
+- [ForecastPeriod](https://apis.io/schemas/xweather/xweather-forecast-period/)
+- [ForecastsResponse](https://apis.io/schemas/xweather/xweather-forecasts-response/)
+- [LightningResponse](https://apis.io/schemas/xweather/xweather-lightning-response/)
+- [LightningStrike](https://apis.io/schemas/xweather/xweather-lightning-strike/)
+- [LightningThreatsResponse](https://apis.io/schemas/xweather/xweather-lightning-threats-response/)
+- [Location](https://apis.io/schemas/xweather/xweather-location/)
+- [MaritimeResponse](https://apis.io/schemas/xweather/xweather-maritime-response/)
+- [ObservationsResponse](https://apis.io/schemas/xweather/xweather-observations-response/)
+- [TropicalCyclonesResponse](https://apis.io/schemas/xweather/xweather-tropical-cyclones-response/)
 
-#### Properties
+#### JSON Structure (1)
 
-- [Documentation](https://www.xweather.com/docs/weather-api)
-- [Getting Started](https://www.xweather.com/docs/weather-api/getting-started/authentication)
-- [API Reference](https://www.xweather.com/docs/weather-api/endpoints)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/openapi/xweather-weather-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xweather-weather-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xweather-weather-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Data models expressed in JSON Structure.
 
-## Common Properties
+- [Xweather Weather Api Structure](https://apis.io/json-structure/xweather/xweather-weather-api-structure/)
 
-- [GitHub Organization](https://github.com/vaisala-xweather)
-- [LinkedIn](https://www.linkedin.com/company/xweather)
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xweather Context](https://apis.io/jsonld/xweather/xweather-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Xweather Vocabulary](https://apis.io/vocabularies/xweather/xweather-vocabulary/)
+
+#### Examples (7)
+
+Example requests and responses.
+
+- [Xweather Get Air Quality Example](https://apis.io/examples/xweather/xweather-get-air-quality-example/)
+- [Xweather Get Alerts Example](https://apis.io/examples/xweather/xweather-get-alerts-example/)
+- [Xweather Get Conditions Example](https://apis.io/examples/xweather/xweather-get-conditions-example/)
+- [Xweather Get Forecasts Example](https://apis.io/examples/xweather/xweather-get-forecasts-example/)
+- [Xweather Get Lightning Example](https://apis.io/examples/xweather/xweather-get-lightning-example/)
+- [Xweather Get Maritime Example](https://apis.io/examples/xweather/xweather-get-maritime-example/)
+- [Xweather List Tropical Cyclones Example](https://apis.io/examples/xweather/xweather-list-tropical-cyclones-example/)
+
+#### Collections (10)
+
+Postman and Open Collection request collections.
+
+- [Xweather Weather Air Quality API](https://apis.io/collections/xweather/open-xweather-air-quality-api/)
+- [Xweather Weather Air Quality Alerts API](https://apis.io/collections/xweather/open-xweather-alerts-api/)
+- [Xweather Weather Air Quality Conditions API](https://apis.io/collections/xweather/open-xweather-conditions-api/)
+- [Xweather Weather Air Quality Fires API](https://apis.io/collections/xweather/open-xweather-fires-api/)
+- [Xweather Weather Air Quality Forecasts API](https://apis.io/collections/xweather/open-xweather-forecasts-api/)
+- [Xweather Weather Air Quality Lightning API](https://apis.io/collections/xweather/open-xweather-lightning-api/)
+- [Xweather Weather Air Quality Maritime API](https://apis.io/collections/xweather/open-xweather-maritime-api/)
+- [Xweather Weather Air Quality Observations API](https://apis.io/collections/xweather/open-xweather-observations-api/)
+- [Xweather Weather Air Quality Tropical API](https://apis.io/collections/xweather/open-xweather-tropical-api/)
+- [Xweather Weather API](https://apis.io/collections/xweather/open-xweather-weather-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Xweather — jsonschema rules](https://apis.io/rules/xweather/xweather-jsonschema-spectral-rules/)
+- [Xweather API Rules](https://apis.io/rules/xweather/xweather-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Xweather Authentication](https://apis.io/security/xweather/xweather-authentication/)
+- [Xweather Domain Security](https://apis.io/security/xweather/xweather-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Xweather Plans Pricing](https://apis.io/plans/xweather/xweather-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Xweather Rate Limits](https://apis.io/rate-limits/xweather/xweather-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Xweather Finops](https://apis.io/finops/xweather/xweather-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://xweather.com)
 - [Documentation](https://www.xweather.com/docs/weather-api)
-- [API Reference](https://www.xweather.com/docs/weather-api/endpoints)
-- [Authentication](https://www.xweather.com/docs/weather-api/getting-started/authentication)
-- [Sign Up](https://www.xweather.com/)
+- [API reference](https://www.xweather.com/docs/weather-api/endpoints)
 - [Pricing](https://www.xweather.com/weather-api)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/openapi/xweather-weather-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-schema/xweather-location-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-schema/xweather-conditions-observation-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-schema/xweather-forecast-period-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-schema/xweather-alert-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-schema/xweather-lightning-strike-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-schema/xweather-air-quality-observation-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-structure/xweather-weather-api-structure.json)
-- [J S O N L D Context](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/json-ld/xweather-context.jsonld)
-- [Vocabulary](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/vocabulary/xweather-vocabulary.yml)
-- [Spectral Rules](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/rules/xweather-rules.yml)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-get-conditions-example.json)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-get-forecasts-example.json)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-get-alerts-example.json)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-get-lightning-example.json)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-get-air-quality-example.json)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-list-tropical-cyclones-example.json)
-- [Example](https://raw.githubusercontent.com/api-evangelist/xweather/refs/heads/main/examples/xweather-get-maritime-example.json)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
+- [Blog](https://www.xweather.com/blog/category/news)
+- [GitHub](https://github.com/vaisala-xweather)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 41.7** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 61.2 |
+| Contract governance | 27.3 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 31.6 |
+
+**Agent readiness 28.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xweather/](https://apis.io/providers/xweather/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xweather: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xweather/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
