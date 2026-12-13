@@ -145,27 +145,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Xweather Agentic Access](https://apis.io/agentic-access/xweather/xweather-agentic-access/)
 
-#### JSON Schema (17)
+#### JSON Schema (135)
 
 The data models the API reads and writes.
 
 - [AirQualityObservation](https://apis.io/schemas/xweather/xweather-air-quality-observation/)
 - [AirQualityResponse](https://apis.io/schemas/xweather/xweather-air-quality-response/)
+- [AirqualityArchiveGeoJson](https://apis.io/schemas/xweather/xweather-airquality-archive-geo-json/)
+- [AirqualityArchiveResponse](https://apis.io/schemas/xweather/xweather-airquality-archive-response/)
+- [AirqualityArchiveRouteResponse](https://apis.io/schemas/xweather/xweather-airquality-archive-route-response/)
+- [AirqualityArchiveSingleResponse](https://apis.io/schemas/xweather/xweather-airquality-archive-single-response/)
+- [AirqualityForecastsGeoJson](https://apis.io/schemas/xweather/xweather-airquality-forecasts-geo-json/)
+- [AirqualityForecastsResponse](https://apis.io/schemas/xweather/xweather-airquality-forecasts-response/)
+- [AirqualityForecastsRouteResponse](https://apis.io/schemas/xweather/xweather-airquality-forecasts-route-response/)
+- [AirqualityForecastsSingleResponse](https://apis.io/schemas/xweather/xweather-airquality-forecasts-single-response/)
+- [AirqualityGeoJson](https://apis.io/schemas/xweather/xweather-airquality-geo-json/)
+- [AirqualityIndexGeoJson](https://apis.io/schemas/xweather/xweather-airquality-index-geo-json/)
+- [AirqualityIndexResponse](https://apis.io/schemas/xweather/xweather-airquality-index-response/)
+- [AirqualityIndexRouteResponse](https://apis.io/schemas/xweather/xweather-airquality-index-route-response/)
+- [AirqualityIndexSingleResponse](https://apis.io/schemas/xweather/xweather-airquality-index-single-response/)
+- [AirqualityResponse](https://apis.io/schemas/xweather/xweather-airquality-response/)
+- [AirqualityRouteResponse](https://apis.io/schemas/xweather/xweather-airquality-route-response/)
+- [AirqualitySingleResponse](https://apis.io/schemas/xweather/xweather-airquality-single-response/)
 - [Alert](https://apis.io/schemas/xweather/xweather-alert/)
 - [AlertsResponse](https://apis.io/schemas/xweather/xweather-alerts-response/)
+- [AlertsSummaryGeoJson](https://apis.io/schemas/xweather/xweather-alerts-summary-geo-json/)
+- [AlertsSummaryResponse](https://apis.io/schemas/xweather/xweather-alerts-summary-response/)
+- [AlertsSummarySingleResponse](https://apis.io/schemas/xweather/xweather-alerts-summary-single-response/)
 - [ConditionsObservation](https://apis.io/schemas/xweather/xweather-conditions-observation/)
 - [ConditionsRecord](https://apis.io/schemas/xweather/xweather-conditions-record/)
-- [ConditionsResponse](https://apis.io/schemas/xweather/xweather-conditions-response/)
-- [FiresResponse](https://apis.io/schemas/xweather/xweather-fires-response/)
-- [ForecastPeriod](https://apis.io/schemas/xweather/xweather-forecast-period/)
-- [ForecastsResponse](https://apis.io/schemas/xweather/xweather-forecasts-response/)
-- [LightningResponse](https://apis.io/schemas/xweather/xweather-lightning-response/)
-- [LightningStrike](https://apis.io/schemas/xweather/xweather-lightning-strike/)
-- [LightningThreatsResponse](https://apis.io/schemas/xweather/xweather-lightning-threats-response/)
-- [Location](https://apis.io/schemas/xweather/xweather-location/)
-- [MaritimeResponse](https://apis.io/schemas/xweather/xweather-maritime-response/)
-- [ObservationsResponse](https://apis.io/schemas/xweather/xweather-observations-response/)
-- [TropicalCyclonesResponse](https://apis.io/schemas/xweather/xweather-tropical-cyclones-response/)
+- …and 110 more published on APIs.io
 
 #### JSON Structure (1)
 
